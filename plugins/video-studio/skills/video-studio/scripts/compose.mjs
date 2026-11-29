@@ -185,7 +185,9 @@ const cursorAt = (x, srcT) => {
 const camera = (x, t) => {
 	if (IPHONE) return { tx: 0, ty: 0, rx: 0, ry: 0, rz: 0, scale: 1 };
 	const c = cameraWide(x, t);
-	if (!VERTICAL) return c;
+	// storyboard.frameScale: makes the app window bigger (or smaller) in the 16:9 frame; 1 = default.
+	// About 1.17 fills the height (static shots at 1.05, push-ins up to 1.085) with a thin margin left.
+	if (!VERTICAL) return { ...c, scale: c.scale * (Number(board.frameScale) || 1) };
 	// Vertical: the frame is already sized for the screen, so keep tilts subtle and scale near 1.
 	return { tx: c.tx * 0.3, ty: c.ty * 0.5, rx: c.rx * 0.55, ry: c.ry * 0.45, rz: c.rz * 0.4, scale: Math.min(1, c.scale / 0.9) };
 };

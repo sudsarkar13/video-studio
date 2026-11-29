@@ -13,6 +13,7 @@ A storyboard is one JSON file. Paths inside it (logo, images, voice clips) are r
 | `viewport` | Recording size in CSS px and `scale`. Desktop `{1600, 900, 2}`; iPhone `{393, 600, 2.748}` (= 1080 × 1649). |
 | `device` | `{ mobile: true, userAgent }` to record as a phone (touch, mobile layout). Use an iPhone Safari user agent for `iphone`. |
 | `iphone` | `{ url, time }` shown in Safari's bar and the status bar (default: the site's host, 9:41). |
+| `frameScale` | Horizontal only: multiplies the app window's size in the frame (default 1, the window at 90 % with brand background around it). `1.17` makes it nearly fill a TV screen with a thin margin. |
 | `output` | `{ width, height, fps }` for horizontal (default 1920 × 1080 at 30). 9:16 layouts are always 1080 × 1920. |
 | `pacing` | `{ lead, tail, rampSpeed, endCard, minScene }`. Defaults 0.5 s, 0.8 s, 6×, 3 s, 3 s. Instant cuts: `{0.35, 0.5, 15, 2.5, 2.5}`. |
 | `brand` | `{ name, logo, colors: { bg, bg2, accent } }`: card and end-card colours, logo plate. |
