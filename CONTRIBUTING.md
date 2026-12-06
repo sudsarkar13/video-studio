@@ -4,7 +4,7 @@
 
 Video Studio is tested on **macOS** so far. **Linux and Windows have not been tested yet**, and reports from them are the most valuable help you can give.
 
-1. Install it (plugin or zip, see the README) and run the doctor: `node <skill folder>/scripts/doctor.mjs`.
+1. Install it (see the README) and run the doctor: `node <skill folder>/scripts/doctor.mjs`.
 2. Try a small card video first (no recording needed), then a recording of any public website.
 3. Open a **[Platform test report](https://github.com/sudsarkar13/video-studio/issues/new?template=platform-test.yml)**, even if everything worked. "Works on Ubuntu 24.04" is useful too.
 
@@ -21,4 +21,4 @@ The maintainer reads every issue, reproduces it, and applies and verifies fixes 
 - The version lives in `plugins/video-studio/.claude-plugin/plugin.json`.
 - Pinned dependency versions and model checksums live in `scripts/lib/paths.mjs`. If you change one, change `reference/setup.md` too; `tools/build_zip.py` refuses to build when they differ.
 - Plugin users get updates with `/plugin update video-studio`.
-- The zip is rebuilt with `python3 tools/build_zip.py` and published on https://sudeeptasarkar.in.
+- `python3 tools/build_zip.py` builds a zip of the skill for local use. The zip is not published anywhere yet.

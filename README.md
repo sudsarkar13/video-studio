@@ -13,8 +13,6 @@ As a Claude Code plugin:
 /plugin install video-studio@video-studio
 ```
 
-Or download the zip from https://sudeeptasarkar.in, unzip it into `~/.claude/skills/`, and run `node ~/.claude/skills/video-studio/install/install.mjs` (the same installer on macOS, Linux and Windows).
-
 ## Platform status
 
 Tested on **macOS**. **Linux and Windows are written for but not yet tested.** Please help: open a [Platform test report](https://github.com/sudsarkar13/video-studio/issues/new?template=platform-test.yml) or a [Bug report](https://github.com/sudsarkar13/video-studio/issues/new?template=bug-report.yml). See [CONTRIBUTING.md](CONTRIBUTING.md).

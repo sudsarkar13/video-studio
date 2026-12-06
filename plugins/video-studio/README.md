@@ -52,18 +52,6 @@ Short "instant" cuts reuse the same recordings.
 
 Then ask Claude for a video. The first time, it runs the installer with your approval, which sets up the browser library, the Python voice engine and the voice model, then checks everything.
 
-### From the zip (sudeeptasarkar.in)
-
-1. Download `video-studio-<version>.zip` and unzip it into your Claude skills folder:
-   - macOS / Linux: `~/.claude/skills/`
-   - Windows: `%USERPROFILE%\.claude\skills\`
-
-   You should end up with `.claude/skills/video-studio/SKILL.md`.
-2. Run the installer once (the same command on every OS):
-   - macOS / Linux: `node ~/.claude/skills/video-studio/install/install.mjs`
-   - Windows: `node "%USERPROFILE%\.claude\skills\video-studio\install\install.mjs"`
-3. Check it: `node ~/.claude/skills/video-studio/install/install.mjs --check`
-
 Prefer to see every step? `reference/setup.md` has the same steps as plain commands for each OS.
 
 The installer writes only to a data folder (`~/.local/share/video-studio`, or `%LOCALAPPDATA%\video-studio` on Windows). It never installs system software for you; if ffmpeg or a browser is missing, the doctor prints the command for your OS.
